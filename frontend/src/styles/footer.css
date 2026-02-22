@@ -1,0 +1,97 @@
+:root {
+  --primary: #8b1c4a;
+}
+
+/* MAIN FOOTER */
+
+.flight-footer {
+  background: linear-gradient(135deg, #5a0f2f 0%, #8b1c4a 60%, #b63a6b 100%);
+  padding-top: 70px;
+  margin-top: 90px;
+  color: white;
+}
+
+/* GRID */
+
+.footer-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 60px 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 55px;
+}
+
+/* COLUMN */
+
+.footer-column h4 {
+  font-size: 15px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.footer-column ul {
+  padding: 0;
+  list-style: none;
+}
+
+.footer-column li {
+  font-size: 13px;
+  margin-bottom: 11px;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: all 0.3s ease;
+}
+
+/* LINK HOVER EFFECT */
+
+.footer-column li:hover {
+  opacity: 1;
+  transform: translateX(6px);
+  color: #ffd6e6;
+}
+
+/* SOCIAL SECTION */
+
+.social-section h4 {
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* SOCIAL BUTTON */
+
+.social-icons span {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  font-size: 17px;
+}
+
+
+.social-icons span:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #ffd6e6 100%);
+  color: var(--primary);
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  padding: 18px;
+  font-size: 12px;
+  opacity: 0.85;
+}
